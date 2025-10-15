@@ -6,6 +6,15 @@ int main()
     cout << "Test git" << endl;
 
     cout << "New button create" << endl;
+    cout << "create btn exit" << endl;
 
+
+    ///////////////////
+
+
+
+
+
+    cout << "Test git home" << endl;
 }
 

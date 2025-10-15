@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\kap19\\Desktop\\Class\\test_git\\",
+  "WorkspaceRootPath": "C:\\Users\\kap19\\Desktop\\Home\\test_git\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BE245BA8-AE55-48D1-A4C3-73A3D1BDCF33}|test_git\\test_git.vcxproj|C:\\Users\\kap19\\Desktop\\Class\\test_git\\test_git\\test_git.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{BE245BA8-AE55-48D1-A4C3-73A3D1BDCF33}|test_git\\test_git.vcxproj|C:\\Users\\kap19\\Desktop\\Home\\test_git\\test_git\\test_git.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{BE245BA8-AE55-48D1-A4C3-73A3D1BDCF33}|test_git\\test_git.vcxproj|solutionrelative:test_git\\test_git.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "test_git.cpp",
-              "DocumentMoniker": "C:\\Users\\kap19\\Desktop\\Class\\test_git\\test_git\\test_git.cpp",
+              "DocumentMoniker": "C:\\Users\\kap19\\Desktop\\Home\\test_git\\test_git\\test_git.cpp",
               "RelativeDocumentMoniker": "test_git\\test_git.cpp",
-              "ToolTip": "C:\\Users\\kap19\\Desktop\\Class\\test_git\\test_git\\test_git.cpp",
+              "ToolTip": "C:\\Users\\kap19\\Desktop\\Home\\test_git\\test_git\\test_git.cpp",
               "RelativeToolTip": "test_git\\test_git.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-15T17:26:24.743Z",
               "EditorCaption": ""
